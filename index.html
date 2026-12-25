@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <!-- SEO: Title & Description with Local Keywords -->
+  <title>Enaiposha Girls Senior School | Naivasha, Nakuru County</title>
+  <meta name="description" content="Enaiposha Girls Senior School is a C2 Public Girls boarding school in Naivasha, Nakuru County, Kenya. Offering CBC pathways in STEM, Social Sciences, and Arts & Sports.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/webp" href="assets/logo.webp">
+  <link rel="apple-touch-icon" href="assets/logo.webp">
+
+  <!-- Open Graph / Social preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Enaiposha Girls Senior School | Naivasha, Nakuru County">
+  <meta property="og:description" content="Empowering girls. Inspiring excellence. A C2 Public Girls boarding school in Naivasha, Nakuru County, Kenya.">
+  <meta property="og:image" content="assets/ENAIPOSHA_GIRLS.webp">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- SEO: Structured Data (JSON-LD) for Local Search -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "School",
+    "name": "Enaiposha Girls Senior School",
+    "alternateName": "Enaiposha Girls High School",
+    "url": "https://enaiposhagirlsseniorschoolnaivasha.netlify.app/",
+    "logo": "https://enaiposhagirlsseniorschoolnaivasha.netlify.app/assets/logo.webp",
+    "description": "A C2 Public Girls boarding school in Naivasha, Nakuru County, Kenya, offering CBC pathways in STEM, Social Sciences, and Arts & Sports.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Naivasha",
+      "addressRegion": "Nakuru County",
+      "addressCountry": "KE"
+    },
+    "telephone": "+254715681081",
+    "email": "enaiposhagirls.hs@gmail.com",
+    "foundingDate": "2024",
+    "numberOfStudents": "425"
+  }
+  </script>
+
+  <style>
+    /* --- Variables & Base --- */
+    :root{--green:#174c32;--deep:#0e3523;--leaf:#2f7049;--gold:#e8c96a;--cream:#f6f5ef;--ink:#17241c;--muted:#5f6b62;--white:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{color:inherit}
+    .wrap{width:min(1160px,92%);margin:auto}
+
+    /* --- Topline & Header --- */
+    .topline{background:var(--deep);color:#e9f0e9;font-size:.85rem;padding:.45rem 0}
+    header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 3px 18px #102c1b12}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+    
+    .brand{display:flex;align-items:center;gap:.8rem;text-decoration:none;flex-shrink:0}
+    .brand span{white-space:nowrap;}
+    .brand img{width:72px;height:72px;object-fit:contain;border-radius:50%;background:#fff;transition:width .3s, height .3s}
+    .brand strong{display:block;color:var(--green);font-size:1rem;line-height:1.2;letter-spacing:.02em}
+    .brand small{display:block;color:var(--muted);font-size:.76rem;letter-spacing:.12em;margin-top:.25rem}
+    
+    nav{display:flex;align-items:center;gap:1.2rem;margin-left:auto;}
+    nav a{text-decoration:none;font-weight:650;font-size:.91rem;color:#243a2c;transition:color .2s;white-space:nowrap;position:relative;padding-bottom:4px;}
+    nav a:hover{color:var(--leaf)}
+    
+    /* Scrollspy Active State */
+    nav a.active { color: var(--green); }
+    nav a.active::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background-color: var(--gold);
+      border-radius: 2px;
+    }
+    
+    .menu{display:none;border:0;background:var(--green);color:#fff;border-radius:8px;padding:.6rem .8rem;font-size:1.2rem;cursor:pointer;min-width:44px;min-height:44px;align-items:center;justify-content:center}
+
+    /* --- Hero Section --- */
+    .hero{background:linear-gradient(110deg,#0d3524,#174c32);color:#fff;padding:0}
+    .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center;padding:clamp(2.5rem,5vw,4.5rem) 0}
+    .hero-photos{display:grid;grid-template-columns:1fr;gap:.8rem}
+    .hero-photos img{display:block;width:100%;height:auto;border-radius:16px;border:3px solid var(--gold)}
+    .hero-photos img:first-child{aspect-ratio:16/10;object-fit:cover}
+    .hero-photos img+img{aspect-ratio:16/7;object-fit:cover;object-position:center 65%}
+    .uniform-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem}
+    .uniform-grid figure{margin:0;border:1px solid #e4e9e2;border-radius:14px;overflow:hidden;background:#fff}
+    .uniform-grid img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;background:#edf2e9}
+    .uniform-grid figcaption{padding:.65rem .8rem;font-weight:700;color:var(--green);font-size:.9rem}
+    section[id]{scroll-margin-top:90px}
+    .hero-inner{min-width:0}
+    .eyebrow{text-transform:uppercase;letter-spacing:.18em;font-weight:800;font-size:.76rem;color:var(--gold)}
+    h1{font-size:clamp(2.3rem,4.6vw,3.8rem);line-height:1.04;margin:.8rem 0 1.25rem;letter-spacing:-.04em}
+    .hero p{font-size:clamp(1rem,2vw,1.2rem);max-width:620px;color:#eef5ef}
+    .actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem}
+    .btn{display:inline-block;padding:.85rem 1.2rem;border-radius:8px;font-weight:750;text-decoration:none;border:2px solid transparent;transition:opacity .2s}
+    .btn:hover{opacity:.9}
+    .btn.gold{background:var(--gold);color:#193d28}
+    .btn.outline{border-color:#ffffffa6;color:#fff}
+
+    /* --- Global Sections --- */
+    section{padding:clamp(3.2rem,6vw,5.5rem) 0}
+    .section-head{max-width:720px;margin-bottom:2rem}
+    .section-head h2{font-size:clamp(1.8rem,3.8vw,2.8rem);line-height:1.15;color:var(--green);margin:.45rem 0 .8rem;letter-spacing:-.025em}
+    .section-head p{color:var(--muted);margin:0}
+    .note{font-size:.85rem;color:var(--muted)}
+
+    /* --- Flexbox Layouts --- */
+    .grid, .quote-grid {display: flex;flex-wrap: wrap;justify-content: center;gap: 1.2rem;}
+    .grid > *, .quote-grid > * {flex: 1 1 calc(33.333% - 1.2rem);min-width: 280px;max-width: 400px;}
+
+    .card{border:1px solid #e4e9e2;border-radius:16px;padding:1.5rem;background:#fff;box-shadow:0 10px 30px #143e2610;text-align:left;width:100%}
+    .card .symbol{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:10px;background:#edf2e9;color:var(--green)}
+    .card .symbol svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .card h3{color:var(--green);margin:.65rem 0 .4rem}
+    .card p{color:var(--muted);margin:0}
+
+    .values{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem}
+    .value{flex:1 1 calc(20% - .8rem);min-width:140px;max-width:220px;padding:1.2rem .8rem;border-radius:12px;background:#edf2e9;text-align:center;font-weight:750;color:var(--green)}
+
+    /* --- Mission & Vision --- */
+    .mission{background:var(--cream)}
+    .mission-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+    .mission-card{background:#fff;border-radius:16px;padding:clamp(1.4rem,3vw,2.2rem);border-top:4px solid var(--gold)}
+    .mission-card h3{color:var(--green);margin:.25rem 0 .65rem;font-size:1.35rem}
+
+    /* --- Story Sections --- */
+    .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+    .story-grid img{width:100%;height:100%;min-height:360px;max-height:460px;object-fit:cover;border-radius:18px;display:block}
+    .story-grid h2{font-size:clamp(1.8rem,3.5vw,2.8rem);line-height:1.15;color:var(--green);margin:.4rem 0 1rem}
+    .story-grid p{color:var(--muted)}
+
+    /* --- Gallery Grid --- */
+    .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+    .gallery-grid figure{margin:0;position:relative;overflow:hidden;border-radius:14px;background:#e9efe7;aspect-ratio:1/1}
+    .gallery-grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+    .gallery-grid figure:hover img{transform:scale(1.05)}
+    .gallery-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:.55rem .8rem;font-size:.78rem;color:#fff;background:linear-gradient(transparent,#0e3523cc)}
+
+    /* --- Testimonials --- */
+    .quotes{background:#f8faf7}
+    .quote{background:#fff;border-radius:16px;padding:1.6rem;border:1px solid #e4e9e2;box-shadow:0 10px 30px #143e2610;position:relative;width:100%}
+    .quote::before{content:"\201C";position:absolute;top:-8px;left:14px;font-size:4rem;line-height:1;color:var(--gold);font-family:Georgia,serif}
+    .quote p{color:#2a3b2f;margin:.6rem 0 1rem;font-style:italic;font-size:.98rem}
+    .quote cite{display:block;font-style:normal;font-weight:700;color:var(--green);font-size:.88rem}
+    .quote cite span{display:block;font-weight:500;color:var(--muted);font-size:.8rem;margin-top:.2rem}
+
+    /* --- CTA & Footer --- */
+    .cta{background:var(--green);color:#fff}
+    .cta h2{font-size:clamp(1.8rem,4vw,3rem);line-height:1.15;margin:.4rem 0}
+    .cta p{color:#e2eee5;max-width:700px}
+    .cta .btn{margin-top:.7rem}
+    
+    footer{background:#0c2e1e;color:#e3eee6;padding:2.4rem 0}
+    .footer-grid{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+    .footer-grid p{margin:.3rem 0;color:#bdcfc2;font-size:.92rem}
+    footer a{color:#fff}
+
+    @media(max-width:1080px){
+      .menu{display:inline-flex}
+      nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;padding:1rem 4%;box-shadow:0 10px 18px #102c1b12;flex-direction:column;align-items:flex-start;gap:0;margin-left:0;}
+      nav.open{display:flex}
+      nav a{font-size:.95rem;padding:.75rem 0;width:100%;border-bottom:1px solid #eef2ec; padding-bottom:.75rem;}
+      nav a.active::after { display: none; } /* Hide gold underline on mobile */
+      nav a.active { color: var(--leaf); background: #f8faf7; } /* Different highlight for mobile */
+      
+    }
+
+    /* --- Responsive Breakpoint: 850px --- */
+    @media(max-width:850px){
+      .brand img{width:56px;height:56px}
+      .brand strong{font-size:.87rem}
+      .brand small{font-size:.67rem}
+      .hero-grid{grid-template-columns:1fr}
+      .mission-grid, .story-grid{grid-template-columns:1fr}
+      .grid > *, .quote-grid > *{flex:1 1 100%;max-width:none}
+      .gallery-grid{grid-template-columns:1fr 1fr}
+      .story-grid img{min-height:280px;max-height:320px}
+    }
+
+    @media(max-width:480px){
+      .values .value{flex:1 1 calc(50% - .8rem)}
+      .gallery-grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="topline"><div class="wrap">Faith • Learning • Responsibility • Excellence</div></div>
+  
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Enaiposha Girls Senior School home">
+        <img src="assets/logo.webp" alt="Enaiposha Girls Senior School logo">
+        <span><strong>ENAIPOSHA GIRLS</strong><small>SENIOR SCHOOL</small></span>
+      </a>
+      <button class="menu" aria-label="Open navigation" aria-expanded="false" onclick="const n=document.querySelector('nav');const open=n.classList.toggle('open');this.setAttribute('aria-expanded',open)">☰</button>
+      <nav>
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#academics">Our Approach</a>
+        <a href="#values">Core Values</a>
+        <a href="#uniform">Uniform</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="wrap hero-grid"><div class="hero-inner">
+        <div class="eyebrow">Welcome to Enaiposha Girls Senior School</div>
+        <h1>Empowering Girls.<br>Inspiring Excellence.</h1>
+        <p>We are committed to moulding Godly, innovative, responsible and self-reliant young women who can contribute positively to national unity and development.</p>
+        <div class="actions">
+          <a class="btn gold" href="#about">Discover Our School</a>
+          <a class="btn outline" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-photos">
+        <img src="assets/students-academic.webp" alt="Enaiposha Girls students in uniform with staff" width="1280" height="960">
+        <img src="assets/tree-planting.webp" alt="Students watering a newly planted tree">
+      </div></div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow" style="color:#53845f">Who We Are</div>
+          <h2>Growing confident, capable young women</h2>
+          <p>Enaiposha Girls Senior School is committed to quality education that nurtures character, encourages innovation and prepares learners to contribute meaningfully to society.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="symbol" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </div>
+            <h3>Quality Education</h3>
+            <p>Supporting learners to pursue knowledge, develop skills and work towards their full potential in the CBC pathways: STEM, Social Sciences, and Arts & Sports.</p>
+          </article>
+          <article class="card">
+            <div class="symbol" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg>
+            </div>
+            <h3>Responsibility</h3>
+            <p>Encouraging care for the environment, service to others and responsible citizenship.</p>
+          </article>
+          <article class="card">
+            <div class="symbol" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/></svg>
+            </div>
+            <h3>Character &amp; Leadership</h3>
+            <p>Nurturing integrity, accountability, teamwork and self-reliance in every learner.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="mission" id="academics">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow" style="color:#53845f">Our Purpose</div>
+          <h2>Guided by purpose. Driven by possibility.</h2>
+          <p>Our mission and vision guide our commitment to the girl child.</p>
+        </div>
+        <div class="mission-grid">
+          <article class="mission-card">
+            <h3>Our Mission</h3>
+            <p>To mould the girl child into a Godly, innovative, responsible self-reliant individual empowered to positively and efficiently contribute to national unity and development.</p>
+          </article>
+          <article class="mission-card">
+            <h3>Our Vision</h3>
+            <p>To be an acclaimed centre of excellence in the provision of quality secondary school education to the girl child.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Values -->
+    <section id="values">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow" style="color:#53845f">What We Stand For</div>
+          <h2>Our Core Values</h2>
+          <p>These values shape our learning community and guide how we work together.</p>
+        </div>
+        <div class="values">
+          <div class="value">Integrity</div>
+          <div class="value">Hard Work</div>
+          <div class="value">Teamwork &amp; Team Spirit</div>
+          <div class="value">Accountability</div>
+          <div class="value">Quality Services</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Uniform -->
+    <section id="uniform">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>School uniform</h2>
+          <p>Class wear, games kit, socks and shoes.</p>
+        </div>
+        <div class="uniform-grid">
+          <figure><img src="assets/uniform-pullover.webp" alt="Sleeveless pullover" width="800" height="546" loading="lazy"><figcaption>Sleeveless pullover</figcaption></figure>
+          <figure><img src="assets/uniform-sweater.webp" alt="School sweater" width="612" height="800" loading="lazy"><figcaption>School sweater</figcaption></figure>
+          <figure><img src="assets/uniform-shirt-tie.webp" alt="Shirt and tie" width="646" height="800" loading="lazy"><figcaption>Shirt and tie</figcaption></figure>
+          <figure><img src="assets/uniform-fleece.webp" alt="Fleece jacket" width="800" height="527" loading="lazy"><figcaption>Fleece jacket</figcaption></figure>
+          <figure><img src="assets/uniform-track-jacket.webp" alt="Tracksuit jacket (front)" width="600" height="800" loading="lazy"><figcaption>Tracksuit jacket (front)</figcaption></figure>
+          <figure><img src="assets/uniform-track-jacket-back.webp" alt="Tracksuit jacket (back)" width="600" height="800" loading="lazy"><figcaption>Tracksuit jacket (back)</figcaption></figure>
+          <figure><img src="assets/uniform-track-trousers.webp" alt="Tracksuit trousers" width="600" height="800" loading="lazy"><figcaption>Tracksuit trousers</figcaption></figure>
+          <figure><img src="assets/uniform-t-shirt.webp" alt="Red T-shirt" width="800" height="541" loading="lazy"><figcaption>Red T-shirt</figcaption></figure>
+          <figure><img src="assets/uniform-shorts.webp" alt="Games shorts" width="600" height="800" loading="lazy"><figcaption>Games shorts</figcaption></figure>
+          <figure><img src="assets/uniform-socks-green.webp" alt="Green socks" width="600" height="800" loading="lazy"><figcaption>Green socks</figcaption></figure>
+          <figure><img src="assets/uniform-socks-white.webp" alt="White socks" width="600" height="800" loading="lazy"><figcaption>White socks</figcaption></figure>
+          <figure><img src="assets/uniform-socks-pair.webp" alt="Green and white socks" width="600" height="800" loading="lazy"><figcaption>Green and white socks</figcaption></figure>
+          <figure><img src="assets/uniform-shoes.webp" alt="Black school shoes" width="600" height="800" loading="lazy"><figcaption>Black school shoes</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" style="background:#f8faf7">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow" style="color:#53845f">Learning Beyond the Classroom</div>
+          <h2>Growing together, caring for our environment</h2>
+          <p>Through shared activities and environmental stewardship, learners practise teamwork, responsibility and care for the world around them.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure>
+            <img src="assets/tree-planting.webp" alt="Enaiposha Girls students planting trees in Naivasha" loading="lazy">
+            <figcaption>Tree-planting activity</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/students-academic.webp" alt="Enaiposha Girls students with school staff" loading="lazy">
+            <figcaption>Our school community</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/ENAIPOSHA_GIRLS.webp" alt="Enaiposha Girls Senior School Crest" loading="lazy">
+            <figcaption>Our School Crest</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="quotes">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow" style="color:#53845f">Voices from our community</div>
+          <h2>What our community says</h2>
+          <p>Reflections from students, staff and parents who make Enaiposha a special place to learn and grow.</p>
+        </div>
+        <div class="quote-grid">
+          <blockquote class="quote">
+            <p>Enaiposha taught me that excellence is a habit — built through discipline, faith and teamwork.</p>
+            <cite>Student <span>Form Four, Class of 2025</span></cite>
+          </blockquote>
+          <blockquote class="quote">
+            <p>The teachers here truly care about each girl's growth, both in academics and in character.</p>
+            <cite>Parent <span>Enaiposha community</span></cite>
+          </blockquote>
+          <blockquote class="quote">
+            <p>We work hard to see every girl leave our school confident, capable and ready for the world.</p>
+            <cite>Staff Member <span>Enaiposha Girls Senior School</span></cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community Story -->
+    <section>
+      <div class="wrap story-grid">
+        <img src="assets/students-academic.webp" alt="Enaiposha Girls Senior School students gathered" loading="lazy">
+        <div>
+          <div class="eyebrow" style="color:#53845f">Our School Community</div>
+          <h2>A place to learn, grow and belong</h2>
+          <p>We believe every girl deserves the opportunity to build knowledge, confidence and a strong sense of responsibility in a supportive school community.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="cta" id="contact">
+      <div class="wrap">
+        <div class="eyebrow">Connect With Us</div>
+        <h2>Welcome to the Enaiposha community.</h2>
+        <p>For admissions, school enquiries or further information, please contact the school office using its official contact details.</p>
+        <p>
+          <strong>Location:</strong> Naivasha, Nakuru County, Kenya<br>
+          <strong>Telephone:</strong> <a href="tel:+254715681081">+254 715 681081</a><br>
+          <strong>Email:</strong> enaiposhagirls.hs@gmail.com
+        </p>
+        <a class="btn gold" href="mailto:enaiposhagirls.hs@gmail.com">Contact the School</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-grid">
+      <div>
+        <strong>ENAIPOSHA GIRLS SENIOR SCHOOL</strong>
+        <p>Empowering girls. Inspiring excellence.</p>
+      </div>
+      <p>© <span id="year"></span> Enaiposha Girls Senior School. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Close mobile menu when a nav link is clicked
+    document.querySelectorAll('nav a').forEach(a => {
+      a.addEventListener('click', () => {
+        const n = document.querySelector('nav');
+        if (n.classList.contains('open')) {
+          n.classList.remove('open');
+          document.querySelector('.menu').setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+
+    // --- SCROLLSPY LOGIC ---
+    const navLinks = document.querySelectorAll('nav a');
+    const sections = document.querySelectorAll('section[id]');
+
+    function updateActiveLink() {
+      // Get current scroll position
+      let current = '';
+      const scrollY = window.pageYOffset;
+      
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.clientHeight;
+        // Offset by 150px to trigger slightly before the section hits the top
+        if (scrollY >= (sectionTop - 150)) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', updateActiveLink);
+    window.addEventListener('load', updateActiveLink); // Run on load to set initial state
+  </script>
+</body>
+</html>
